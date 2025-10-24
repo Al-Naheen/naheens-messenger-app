@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18306228785",
+    "project_id": "naheens-messenger-app",
+    "storage_bucket": "naheens-messenger-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18306228785:android:fe08212f61e47b227b2b10",
+        "android_client_info": {
+          "package_name": "com.example.naheens_messenger_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKRejgYWURucE1JQxjhQs72fzEH7Lno1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
